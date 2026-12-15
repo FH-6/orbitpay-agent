@@ -1,0 +1,6 @@
+.env*
+.venv/
+audit.jsonl
+__pycache__/
+.pytest_cache/
+*.pyc

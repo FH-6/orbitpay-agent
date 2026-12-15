@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitPay Agent · Stellar testnet</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5fa;color:#171932;font:15px/1.5 system-ui,sans-serif}
+main,nav{width:min(1060px,92%);margin:auto}header{background:white;border-bottom:1px solid #dfe2ed}
+nav,section,article div,.row,.actions{display:flex;align-items:center;justify-content:space-between;gap:14px}
+nav{height:76px}nav a{display:flex;align-items:center;gap:10px;color:inherit;font-size:21px;letter-spacing:-1px}
+a{color:#5946ce;font-weight:650;text-decoration:none}nav span,b{background:#efedff;color:#5142ad;padding:5px 12px;border-radius:20px;font-size:13px;font-weight:600}
+section{background:linear-gradient(110deg,#191839,#392b81);color:white;border-radius:22px;padding:40px;margin:36px 0 24px;position:relative;overflow:hidden}
+section div{z-index:1}section svg{position:absolute;right:1%;width:36%}small{font:600 12px monospace;letter-spacing:2px;color:#c4bdff}
+h1{font-size:clamp(30px,4vw,48px);letter-spacing:-2px;line-height:1.15;margin:12px 0}section p{color:#dfdcff;margin:0}
+.grid{display:grid;grid-template-columns:1.9fr 1fr;gap:24px}article{background:white;border:1px solid #e0e2ee;border-radius:18px;padding:26px;min-width:0;margin-bottom:24px}
+h2{font-size:19px;letter-spacing:-.5px;margin:0 0 16px}input,button{font:inherit;border-radius:10px;padding:13px 17px}
+input{width:100%;border:1px solid #cdd1e0;margin:3px 0 20px;background:#fafbfe}input:focus{outline:2px solid #846aff}
+button{background:#5944d9;color:white;border:0;cursor:pointer;font-weight:600}button:hover{background:#4130ae}
+article div{padding:11px 0;border-top:1px solid #eceef6;color:#626780;font-size:14px}strong{color:#171932;text-align:right;overflow-wrap:anywhere;min-width:0}
+.actions{border:0;padding:0}.row span{flex:1;color:#222445;overflow-wrap:anywhere}time,.empty,article p{font-size:14px;color:#626780}.empty{padding:20px;text-align:center;background:#f8f9fc;border-radius:10px;margin:0}
+code{color:#5142ad}article form:has(input[type=hidden]){margin-top:15px}form a{margin-left:12px}
+@media(max-width:760px){.grid{display:block}section svg{opacity:.18;width:70%}article,section{padding:20px}nav a{font-size:17px}.row{flex-wrap:wrap}.row span{flex-basis:100%;order:3}.actions{flex-wrap:wrap}nav span{font-size:11px}}
+</style></head><body>
+<header><nav><a href="/"><svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="13" fill="#5944d9"/><ellipse cx="20" cy="20" rx="21" ry="7" transform="rotate(-35 20 20)" fill="none" stroke="#9989ff" stroke-width="3"/></svg>OrbitPay Agent</a><span>● Stellar testnet</span></nav></header>
+<main><section><div><small>PAYMENT CONSOLE</small><h1>Send XLM in plain English.</h1><p>Review the details and policy checks before signing.</p></div>
+<svg viewBox="0 0 360 245" aria-hidden="true">
+<defs><radialGradient id="planet" cx="30%" cy="15%" r="87%"><stop stop-color="#f0eaff"/><stop offset=".4" stop-color="#ae9aff"/><stop offset=".75" stop-color="#7960ee"/><stop offset="1" stop-color="#4632a5"/></radialGradient></defs>
+<g transform="rotate(-25 180 122)" fill="none" stroke="#c5bfff"><ellipse cx="180" cy="122" rx="174" ry="62" opacity=".3"/><ellipse cx="180" cy="122" rx="144" ry="37"/><circle cx="180" cy="122" r="77" fill="url(#planet)" stroke="none"/><path d="M36 122a144 37 0 0 0 288 0" stroke-width="3"/><circle cx="307" cy="139" r="8" fill="white"/><circle cx="49" cy="82" r="4" fill="#dacfff"/></g><path fill="white" d="M85 30l3 9 9 3-9 3-3 9-3-9-9-3 9-3zM290 172l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg></section>
+$message
+<div class="grid"><article><h2><label for="instruction">New payment</label></h2>
+<form action="/preview" method="post"><input id="instruction" name="instruction" placeholder="Pay Alice 25 XLM for design work" maxlength="512" required autocomplete="off">
+<div class="actions"><span>● $mode</span><button>Review payment →</button></div></form>$setup</article>
+<article><h2>Spending policy</h2><div>Daily usage <strong>$spent / $daily XLM</strong></div><div>Per payment <strong>$cap XLM</strong></div><div>Approval above <strong>$threshold XLM</strong></div></article></div>
+<article><h2>Recent activity · UTC</h2>$rows</article></main></body></html>
